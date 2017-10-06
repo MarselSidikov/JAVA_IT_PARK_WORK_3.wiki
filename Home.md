@@ -1,1 +1,8 @@
-Welcome to the JAVA_IT_PARK_WORK_3 wiki!
+# Правила именования
+
+* локальные переменные - camelCase
+* поля - camelCase
+* методы - camelCase, всегда глаголы. Если метод возвращает true/false он должен начинаться приставкой boolean isLetter(char character);
+* Классы - PascalCase
+* Константы - MAX_SIZE
+
