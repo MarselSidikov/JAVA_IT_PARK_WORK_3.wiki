@@ -6,3 +6,14 @@
 * Классы - PascalCase
 * Константы - MAX_SIZE
 
+https://github.com/MarselSidikov/JAVA_IT_PARK_WORK_4/wiki
+
+https://github.com/MarselSidikov/JavaItis7/wiki
+
+https://github.com/MarselSidikov/JavaItis5
+
+https://github.com/MarselSidikov/JavaItis4
+
+https://github.com/MarselSidikov/JavaItis3
+
+https://github.com/MarselSidikov/JAVA_ENTERPRISE
