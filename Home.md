@@ -17,3 +17,9 @@ https://github.com/MarselSidikov/JavaItis4
 https://github.com/MarselSidikov/JavaItis3
 
 https://github.com/MarselSidikov/JAVA_ENTERPRISE
+
+1) Типы данных и преобразования типов
+2) Структуры управление
+3) Массивы
+4) Функции и процедуры
+----------------------
